@@ -26,7 +26,7 @@ modder at [shatter](https://shatterfn.com)
 
 ### github stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=ccelestrix&show_icons=true&theme=dark&hide_border=true" width="512">
+[<img src="https://github-readme-stats.vercel.app/api?username=ccelestrix&show_icons=true&theme=dark&hide_border=true" width="512">](https://streak-stats.demolab.com/?user=kkaaaarll&theme=dark&hide_border=true&background=00000000)
 
 ---
 
