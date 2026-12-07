@@ -20,6 +20,7 @@ modder at [shatter](https://shatterfn.com)
   <img src="./trippie.jpg" width="65" height="65" title="trippie redd">
   <img src="./juice.jpg" width="65" height="65" title="juice wrld">
   <img src="./xxx.jpg" width="65" height="65" title="xxxtentacion">
+<img src="./bvnita.jpg" width="65" height="65" title="bvnita">
 </p>
 
 ---
