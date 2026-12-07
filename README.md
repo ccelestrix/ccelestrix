@@ -26,7 +26,7 @@ modder at [shatter](https://shatterfn.com)
 
 ### github stats
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ccelestrix&theme=github_dark" width="40%" />
+<img src="https://streak-stats.demolab.com/?user=ccelestrix&theme=dark&hide_border=true&background=00000000" width="60%" />
 
 ---
 
